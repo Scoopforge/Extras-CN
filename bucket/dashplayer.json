@@ -1,12 +1,12 @@
 {
-    "version": "6.25.0",
+    "version": "6.26.0",
     "description": "为英语学习者量身打造的视频播放器",
     "homepage": "https://dash-player.solidspoon.xyz/",
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/solidSpoon/DashPlayer/releases/download/v6.25.0/DashPlayer-6.25.0.setup.exe",
-            "hash": "aabfdcec3fa00cfd2a6161a8ee34ededff3998c594f2a983b802ef0b7b84be9b"
+            "url": "https://github.com/solidSpoon/DashPlayer/releases/download/v6.26.0/DashPlayer-6.26.0.setup.exe",
+            "hash": "d732f208a4ee5a1e1d4a813d180815bccf79400e185e3a3a69a48ad1b323c525"
         }
     },
     "installer": {
