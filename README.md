@@ -188,7 +188,7 @@ scoop config aria2-min-split-size 4M
 |      PixPin       |                      [pixpin](https://pixpin.cn/)                      |    ✓     |                    截图/录屏/OCR                     |
 |     千问办公      |                  [qwenwork-cn](https://qwenwork.cn/)                   |    ✓     |                                                      |
 |   TTS-Vue-Next    |          [tts-vue-next](https://tts-doc.loker.vip/home.html)           |    ✓     |                     微软语音合成                     |
-|    网易UU远程     |                   [uu-remote](https://uuyc.163.com)                    |    ✓     |                                                      |
+|    网易UU远程     |                   [uuremote](https://uuyc.163.com)                    |    ✓     |                                                      |
 |  VideoCaptioner   |    [videocaptioner](https://github.com/WEIFENG2333/VideoCaptioner)     |    ✓     |                       LLM 字幕                       |
 | 微信视频号下载器  |    [wechat-video-downloader](https://changfengbox.top/wechatVideo)     |    ✓     |                       长风盒子                       |
 |  视频号下载助手   |               [wx-channel](https://code.dongzuren.com/)                |    ✓     |                      dongzuren                       |
