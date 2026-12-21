@@ -73,10 +73,13 @@ scoop update
 
 ### 🚀 步骤 4：安装 App
 
-#### 使用 `scoop search` 命令搜索 App 的具体名称
+#### 使用 `scoop-search` 命令搜索 App 的具体名称
+
+`scoop search` 搜索较慢，推荐先安装 `scoop-search` 再利用它搜索：
 
 ```powershell
-scoop search <app_name>
+scoop install scoop-search
+scoop-search <app_name>
 ```
 
 #### 利用插件 `scoop-completion` 协助安装
