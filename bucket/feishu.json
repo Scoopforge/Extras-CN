@@ -1,5 +1,5 @@
 {
-    "version": "8.11.12",
+    "version": "8.12.7",
     "homepage": "https://feishu.cn/",
     "description": "AI 时代先进生产力平台",
     "license": {
@@ -9,8 +9,8 @@
     "notes": "Runtime data are stored in '%APPDATA%\\LarkShell', and are not persisted by Scoop.",
     "architecture": {
         "64bit": {
-            "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/cdd43d1a/Feishu-win32_x64-8.11.12-signed.exe#/dl.7z",
-            "hash": "md5:4ab1a10c32bdfb594931ad808b3d7c06"
+            "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/651175d9/Feishu-win32_x64-8.12.7-signed.exe#/dl.7z",
+            "hash": "md5:97dd08bd8f0b7d70b34605416c4f8e91"
         }
     },
     "extract_to": "app",
