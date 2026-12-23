@@ -1,17 +1,17 @@
 {
-    "version": "4.1.128",
+    "version": "4.1.140",
     "description": "嘉立创 EDA 专业版",
     "homepage": "https://pro.lceda.cn/",
     "license": "Proprietary",
     "innosetup": true,
     "architecture": {
         "64bit": {
-            "url": "https://image.lceda.cn/files/lceda-pro-windows-x64-4.1.128.exe",
-            "hash": "3976389f78bcae0379d1094f87e4f745ddb66820a13d757209ce0e58be5587fc"
+            "url": "https://image.lceda.cn/files/lceda-pro-windows-x64-4.1.140.exe",
+            "hash": "c9f5e861a01f90c64aa11966392acc1185dd8b11b4d4fde1feb82cd5c4e7b7ec"
         },
         "arm64": {
-            "url": "https://image.lceda.cn/files/lceda-pro-windows-arm64-4.1.128.exe",
-            "hash": "915b3ab2f9024beca40c853ccc543975c5ceb12bccc77ae9818067a3d6e38d5e"
+            "url": "https://image.lceda.cn/files/lceda-pro-windows-arm64-4.1.140.exe",
+            "hash": "2d55cf27069b58e9472856ecd7af2ed0c2e8916c3af17e1bcb50f74c4657886a"
         }
     },
     "shortcuts": [
