@@ -157,7 +157,6 @@ scoop config aria2-min-split-size 4M
 |     阿里云盘      |                      [adrive](https://alipan.com)                      |    ✓     |                                                      |
 |     AutoClip      |           [autoclip](https://github.com/zhouxiaoka/autoclip)           |    ✓     |                                                      |
 |     百度云盘      |             [baidunetdisk](https://pan.baidu.com/download)             |    ✓     |                   推荐 WinGet 安装                   |
-| 抖音/TikTok下载器 |         [douk](https://github.com/JoeanAmier/TikTokDownloader)         |    ✓     |                                                      |
 |       抖音        |                      [douyin](https://douyin.com)                      |    ✓     |                                                      |
 |     Edgeless      |                 [edgeless](https://home.edgeless.top)                  |    ✓     |                   by @IsaacWangTT                    |
 |     亿图图示      |                    [edrawmax](https://edrawsoft.cn)                    |    ✓     |                                                      |
