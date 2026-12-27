@@ -1,0 +1,33 @@
+{
+    "version": "5.8",
+    "description": "抖音 / TikTok 平台作品下载与数据采集工具",
+    "homepage": "https://github.com/JoeanAmier/TikTokDownloader",
+    "license": "GPL-3.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/JoeanAmier/TikTokDownloader/releases/download/5.8/DouK-Downloader_V5.8_Windows_X64.zip",
+            "hash": "c96342ef1256b708b26ab742cac2e6f29aed78e40c82d52098af01737951910c"
+        },
+        "arm64": {
+            "url": "https://github.com/JoeanAmier/TikTokDownloader/releases/download/5.8/DouK-Downloader_V5.8_Windows_ARM64.zip",
+            "hash": "6a92703718896758d24f89ac2e7d15e7cb716c2fad5fe2dafe9aad5d22ee17b4"
+        }
+    },
+    "bin": [
+        "DouK-Downloader.exe"
+    ],
+    "persist": "Volume",
+    "checkver": {
+        "github": "https://github.com/JoeanAmier/TikTokDownloader"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/JoeanAmier/TikTokDownloader/releases/download/$version/DouK-Downloader_V$version_Windows_X64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/JoeanAmier/TikTokDownloader/releases/download/$version/DouK-Downloader_V$version_Windows_ARM64.zip"
+            }
+        }
+    }
+}
