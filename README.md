@@ -209,6 +209,7 @@ scoop config aria2-min-split-size 4M
 |       软件屏蔽器       |      [malware-patch](https://github.com/the1812/Malware-Patch)       |    ✓     |                |
 | 微信/QQ/TIM 防撤回补丁 | [revoke-msg-patcher](https://github.com/huiyadanli/RevokeMsgPatcher) |    ✓     |                |
 |        Quicker         |                  [quicker](https://getquicker.net/)                  |    ✓     | by YanMing-lxb |
+|   Argus 任务管理器   |                [argus](https://argustask.com)                |    ✓     |  by @CronusLM   |
 
 ### 开源镜像
 
